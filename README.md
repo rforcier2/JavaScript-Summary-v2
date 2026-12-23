@@ -687,7 +687,7 @@ export default function Root() {
 ```
 
 ## State Management Today (What Happened to Flux & Redux?)
-Years ago, "React + Redux" was almost treated as one word, and people debated Flux vs. Redux constantly. Flux is mostly historical now, and the modern rule of thumb is **use the simplest tool that actually fits the job**:
+Years ago, "React + Redux" was almost treated as one word, and people debated Flux vs. Redux constantly. Flux is mostly historical now and a good rule of thumb is **use the simplest tool that actually fits the job**:
 
 1. **Local state (`useState` / `useReducer`):** Start here. Most state belongs right inside the component (or its closest shared parent).
 2. **Shared UI state (React Context or [Zustand](https://zustand-demo.pmnd.rs/)):** Great for themes, auth user, or sidebar toggles without prop-drilling.
@@ -695,7 +695,7 @@ Years ago, "React + Redux" was almost treated as one word, and people debated Fl
 4. **Complex client state ([Redux Toolkit](https://redux-toolkit.js.org/)):** Great if an app grows big enough that lots of unrelated pieces need to share and update complex state—and RTK eliminates the old manual action-type/switch-statement boilerplate.
 
 ## Modularizing the Workspace (Feature-First Architecture)
-Don't over-engineer small projects—start with a flat folder and only split things up once it starts feeling crowded. When an app *does* grow, grouping by **feature** instead of file type keeps everything a feature needs—its UI, hooks, API calls, styles, and tests—living together:
+Don't over-engineer small projects—start with a flat folder and only split things up once it starts feeling crowded. When an app *does* grow, grouping by **feature** instead of file type keeps everything a feature needs: its UI, hooks, API calls, styles, and tests, living together:
 
 ```text
 src/
