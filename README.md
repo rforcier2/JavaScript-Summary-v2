@@ -15,7 +15,7 @@ Click through any of these live sandboxes as you read:
 * [MDN Web Docs (JavaScript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) — The gold standard reference.
 * [The Modern JavaScript Tutorial (javascript.info)](https://javascript.info/) — Way better than W3Schools for understanding *why* things work.
 * [Can I Use](https://caniuse.com/) — Browser support at a glance.
-* **More of my working examples:** [CodePen (@rforcier2)](https://codepen.io/rforcier2) · [GitHub (@rforcier2)](https://github.com/rforcier2)
+* **More of my working examples:** [CodePen (@rforcier2)](https://codepen.io/rforcier2) · [GitHub portfolio (@rforcier2)](https://rforcier2.github.io/)  · [GitHub (@rforcier2)](https://github.com/rforcier2)
 
 ### Good React & React Native Resources
 * [React Official Docs (react.dev)](https://react.dev/) — Written around function components, Hooks, and React 19.
