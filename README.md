@@ -513,9 +513,8 @@ const overlap = frontend.intersection(backend); // Set(1) { "JS" }
 ```
 
 ## Promises, `async / await` & Real-World `fetch`
-*(I still give Promises extra room because they rock—and `async / await` makes them read like normal top-to-bottom code.)*
 
-In the old days, chained async tasks devolved into callback hell:
+In the old days, chained async tasks devolved into what was lovingly referred to as, callback hell:
 ```js
 doSomething((result) => {
   doSomethingElse(result, (next) => {
